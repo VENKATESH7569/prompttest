@@ -1,2 +1,2 @@
-{"id":"settled","message":"Payment received in full.","expected":"paid","response":"paid"}
-{"id":"partial","message":"Deposit received. Balance due Friday.","expected":"pending","response":"pending"}
+{"id":"password-reset","message":"I forgot my password. How can I sign in again?","expected":"account","response":"account"}
+{"id":"blank-export","message":"The PDF export produces a blank page.","expected":"bug","response":"bug"}

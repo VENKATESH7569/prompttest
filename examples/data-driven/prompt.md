@@ -1,3 +1,3 @@
-Classify this invoice as paid or pending. Reply with just the label.
+Label this support ticket as account or bug. Reply with just the label.
 
 {{message}}
